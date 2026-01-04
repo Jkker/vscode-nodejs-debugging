@@ -18,6 +18,6 @@
   "homepage": "https://github.com/Jkker/vscode-nodejs-debugging",
   "type": "module",
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^4.22.0"
   }
 }
